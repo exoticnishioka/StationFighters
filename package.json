@@ -1,0 +1,10 @@
+{
+  "name": "station-fighters-codex-tools",
+  "private": true,
+  "scripts": {
+    "qa:browser:check": "node -e \"import('playwright').then(() => console.log('playwright import ok')).catch((error) => { console.error(error); process.exit(1); })\""
+  },
+  "devDependencies": {
+    "playwright": "^1.58.2"
+  }
+}

@@ -1,0 +1,5 @@
+enabled = false
+database_url = ""
+auth_token = ""
+mirror_path = "station-fighters/public-scoreboard"
+local_mirror_path = "var/public-scoreboard.json"

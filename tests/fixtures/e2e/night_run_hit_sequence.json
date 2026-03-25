@@ -1,0 +1,25 @@
+{
+  "player_name": "NightRun",
+  "hits": [
+    {
+      "event_type": "hit_candidate",
+      "node_id": "sim-node-01",
+      "target_id": "t01"
+    },
+    {
+      "event_type": "hit_candidate",
+      "node_id": "sim-node-01",
+      "target_id": "t01"
+    },
+    {
+      "event_type": "hit_candidate",
+      "node_id": "sim-node-01",
+      "target_id": "t02"
+    }
+  ],
+  "expected": {
+    "official_score": 250,
+    "confirmed_hits": 2,
+    "rejected_hits": 1
+  }
+}

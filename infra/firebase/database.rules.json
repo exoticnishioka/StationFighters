@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "station-fighters": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[[targets]]
+target_id = "t01"
+station_id = "station-a"
+
+[[targets]]
+target_id = "t02"
+station_id = "station-a"
+
+[[targets]]
+target_id = "t03"
+station_id = "station-b"
+
+[[targets]]
+target_id = "t04"
+station_id = "station-b"

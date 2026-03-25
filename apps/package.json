@@ -1,0 +1,20 @@
+{
+  "name": "station-fighters-workspace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @station-fighters/event-contracts && npm run build -w @station-fighters/control-core-client && npm run build -w @station-fighters/public-mirror-client && npm run build -w @station-fighters/ui-shared && npm run build -w @station-fighters/ops-ui && npm run build -w @station-fighters/public-ui",
+    "qa:browser:check": "node -e \"import('playwright').then(() => console.log('playwright import ok')).catch((error) => { console.error(error); process.exit(1); })\"",
+    "dev:ops": "npm run dev -w @station-fighters/ops-ui",
+    "dev:public": "npm run dev -w @station-fighters/public-ui"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "playwright": "^1.58.2",
+    "typescript": "5.6.3"
+  }
+}

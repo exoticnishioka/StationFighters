@@ -1,0 +1,35 @@
+[workspace]
+members = [
+  "crates/sf-app",
+  "crates/sf-domain",
+  "crates/sf-contracts",
+  "crates/sf-field",
+  "crates/sf-api",
+  "crates/sf-replay",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[workspace.dependencies]
+anyhow = "=1.0.95"
+axum = { version = "=0.8.1", features = ["json", "macros", "ws"] }
+chrono = { version = "=0.4.39", features = ["clock", "serde"] }
+clap = { version = "=4.5.29", features = ["derive"] }
+crc32fast = "=1.4.2"
+futures = "=0.3.31"
+reqwest = { version = "=0.12.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "=1.0.217", features = ["derive"] }
+serde_json = "=1.0.138"
+sha2 = "=0.10.8"
+sqlx = { version = "=0.8.2", default-features = false, features = ["runtime-tokio-rustls", "sqlite"] }
+thiserror = "=2.0.11"
+tokio = { version = "=1.44.2", features = ["full"] }
+tokio-stream = { version = "=0.1.17", features = ["sync"] }
+toml = "=0.8.8"
+tower-http = { version = "=0.6.2", features = ["cors", "trace"] }
+tracing = "=0.1.41"
+tracing-subscriber = { version = "=0.3.20", features = ["env-filter", "fmt"] }
+uuid = { version = "=1.11.0", features = ["serde", "v4"] }

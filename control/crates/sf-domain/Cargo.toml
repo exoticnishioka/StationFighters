@@ -1,0 +1,8 @@
+[package]
+name = "sf-domain"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sf-contracts = { path = "../sf-contracts" }
+thiserror.workspace = true

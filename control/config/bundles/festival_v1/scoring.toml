@@ -1,0 +1,15 @@
+[[targets]]
+target_id = "t01"
+points = 100
+
+[[targets]]
+target_id = "t02"
+points = 150
+
+[[targets]]
+target_id = "t03"
+points = 200
+
+[[targets]]
+target_id = "t04"
+points = 300

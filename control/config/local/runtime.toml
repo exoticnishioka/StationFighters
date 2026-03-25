@@ -1,0 +1,11 @@
+host = "127.0.0.1"
+port = 8080
+data_dir = "var"
+database_path = "var/station_fighters.db"
+bundle_id = "festival_v1"
+node_id = "control-pc-01"
+node_health_tick_ms = 250
+node_stale_after_ms = 3000
+node_degraded_after_ms = 8000
+node_disabled_after_ms = 15000
+non_critical_node_prefixes = ["sim-node"]

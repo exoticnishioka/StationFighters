@@ -1,0 +1,13 @@
+[package]
+name = "sf-replay"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow.workspace = true
+chrono.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+sf-contracts = { path = "../sf-contracts" }
+sqlx.workspace = true
+tokio.workspace = true

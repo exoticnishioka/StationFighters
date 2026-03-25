@@ -1,0 +1,4 @@
+play_created_cue = "queue-rollup"
+play_started_cue = "launch-green"
+hit_confirmed_cue = "impact-flash"
+play_ended_cue = "score-lock"

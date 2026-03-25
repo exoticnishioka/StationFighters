@@ -1,0 +1,11 @@
+node_modules/
+var/
+control/target/
+apps/node_modules/
+apps/apps/*/dist/
+apps/packages/*/dist/
+.codex/
+$qaRoot/
+*.db
+*.sqlite
+*.sqlite3
